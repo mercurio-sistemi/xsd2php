@@ -5,6 +5,8 @@ che servono a ImmobiNet:
 
 - #198 `fix/array-default-when-required`
 - #203 `fix/validator-choice-not-null`
+- #204 `fix/setter-array-docblock-simple-type`
+- #205 `fix/value-method-docblock`
 
 Quando goetas mergia una PR: `git fetch origin && git merge origin/master` (i commit sono gli
 stessi, il merge è pulito; se è stata fatta una squash, risolvere tenendo la versione upstream) e
